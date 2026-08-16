@@ -1,6 +1,6 @@
 package com.projectlearn.repositories.interfaces;
 
-import com.projectlearn.models.domain.User;
+import com.projectlearn.domain.User;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Param;
 import java.util.Optional;

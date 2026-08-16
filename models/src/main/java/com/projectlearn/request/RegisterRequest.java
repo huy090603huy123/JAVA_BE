@@ -1,4 +1,4 @@
-package com.projectlearn.models.request;
+package com.projectlearn.request;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;

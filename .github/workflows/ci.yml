@@ -1,0 +1,32 @@
+name: Java CI/CD with Gradle
+
+# Định nghĩa sự kiện kích hoạt: Chạy mỗi khi bạn push code hoặc tạo Pull Request lên nhánh main hoặc dev
+on:
+  push:
+    branches: [ "main", "dev" ]
+  pull_request:
+    branches: [ "main", "dev" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest # Chạy trên máy chủ ảo hệ điều hành Linux của GitHub
+
+    steps:
+      # 1. Tải mã nguồn của dự án xuống máy chủ ảo
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 2. Cài đặt môi trường Java (Dự án của bạn dùng JDK 25)
+      - name: Set up JDK 25
+        uses: actions/setup-java@v4
+        with:
+          java-version: '25'
+          distribution: 'temurin'
+
+      # 3. Cấp quyền thực thi cho Gradle Wrapper (trên Linux/Mac)
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      # 4. Chạy lệnh Build và Unit Test toàn bộ dự án
+      - name: Run Build and Test with Gradle
+        run: ./gradlew build

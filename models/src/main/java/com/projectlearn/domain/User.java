@@ -1,4 +1,4 @@
-package com.projectlearn.models.domain;
+package com.projectlearn.domain;
 
 import lombok.Data;
 

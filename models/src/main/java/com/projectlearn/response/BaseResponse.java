@@ -1,4 +1,4 @@
-package com.projectlearn.models.response;
+package com.projectlearn.response;
 
 import lombok.Data;
 

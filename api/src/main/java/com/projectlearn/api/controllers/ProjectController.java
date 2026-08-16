@@ -1,11 +1,11 @@
 package com.projectlearn.api.controllers;
 
-import com.projectlearn.models.request.CreateProjectRequest;
-import com.projectlearn.models.request.GetProjectListRequest;
-import com.projectlearn.models.request.UpdateProjectRequest;
-import com.projectlearn.models.response.BaseResponse;
-import com.projectlearn.models.response.PagedResult;
-import com.projectlearn.models.response.ProjectResponse;
+import com.projectlearn.request.CreateProjectRequest;
+import com.projectlearn.request.GetProjectListRequest;
+import com.projectlearn.request.UpdateProjectRequest;
+import com.projectlearn.response.BaseResponse;
+import com.projectlearn.response.PagedResult;
+import com.projectlearn.response.ProjectResponse;
 import com.projectlearn.services.interfaces.IProjectService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;

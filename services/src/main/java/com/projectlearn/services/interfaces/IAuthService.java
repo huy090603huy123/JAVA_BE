@@ -1,10 +1,8 @@
 package com.projectlearn.services.interfaces;
 
-import com.projectlearn.models.request.LoginRequest;
-import com.projectlearn.models.request.RegisterRequest;
-import com.projectlearn.models.response.BaseResponse;
-
-import java.util.Map;
+import com.projectlearn.request.LoginRequest;
+import com.projectlearn.request.RegisterRequest;
+import com.projectlearn.response.BaseResponse;
 
 public interface IAuthService {
     BaseResponse<String> login(LoginRequest request);

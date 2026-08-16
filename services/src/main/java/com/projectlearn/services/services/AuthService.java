@@ -1,9 +1,9 @@
 package com.projectlearn.services.services;
 
-import com.projectlearn.models.domain.User;
-import com.projectlearn.models.request.LoginRequest;
-import com.projectlearn.models.request.RegisterRequest;
-import com.projectlearn.models.response.BaseResponse;
+import com.projectlearn.domain.User;
+import com.projectlearn.request.LoginRequest;
+import com.projectlearn.request.RegisterRequest;
+import com.projectlearn.response.BaseResponse;
 import com.projectlearn.repositories.interfaces.IUserRepository;
 import com.projectlearn.services.interfaces.IAuthService;
 import com.projectlearn.utilities.JwtUtil;
@@ -11,8 +11,6 @@ import com.projectlearn.utilities.PasswordUtil;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
-import java.util.HashMap;
-import java.util.Map;
 import java.util.Optional;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 @Service

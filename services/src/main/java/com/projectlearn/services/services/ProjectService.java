@@ -1,12 +1,12 @@
 package com.projectlearn.services.services;
 
-import com.projectlearn.models.domain.Project;
-import com.projectlearn.models.request.CreateProjectRequest;
-import com.projectlearn.models.request.GetProjectListRequest;
-import com.projectlearn.models.request.UpdateProjectRequest;
-import com.projectlearn.models.response.BaseResponse;
-import com.projectlearn.models.response.PagedResult;
-import com.projectlearn.models.response.ProjectResponse;
+import com.projectlearn.domain.Project;
+import com.projectlearn.request.CreateProjectRequest;
+import com.projectlearn.request.GetProjectListRequest;
+import com.projectlearn.request.UpdateProjectRequest;
+import com.projectlearn.response.BaseResponse;
+import com.projectlearn.response.PagedResult;
+import com.projectlearn.response.ProjectResponse;
 import com.projectlearn.repositories.interfaces.IProjectRepository;
 import com.projectlearn.services.interfaces.IProjectService;
 import com.projectlearn.services.mapper.ProjectMapper;

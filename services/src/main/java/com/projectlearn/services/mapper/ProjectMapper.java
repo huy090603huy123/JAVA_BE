@@ -1,9 +1,9 @@
 package com.projectlearn.services.mapper;
 
-import com.projectlearn.models.domain.Project;
-import com.projectlearn.models.request.CreateProjectRequest;
-import com.projectlearn.models.request.UpdateProjectRequest;
-import com.projectlearn.models.response.ProjectResponse;
+import com.projectlearn.domain.Project;
+import com.projectlearn.request.CreateProjectRequest;
+import com.projectlearn.request.UpdateProjectRequest;
+import com.projectlearn.response.ProjectResponse;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 

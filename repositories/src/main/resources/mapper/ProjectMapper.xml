@@ -13,7 +13,7 @@
     </insert>
 
     <!-- Gọi Store lấy danh sách phân trang -->
-    <select id="getProjectList" statementType="CALLABLE" resultType="com.projectlearn.models.domain.Project">
+    <select id="getProjectList" statementType="CALLABLE" resultType="com.projectlearn.domain.Project">
         {call SPA_Project_GetList(
                 #{keyword, mode=IN, jdbcType=NVARCHAR},
                 #{pageIndex, mode=IN, jdbcType=INTEGER},
@@ -24,7 +24,7 @@
     </select>
 
     <!-- 1. Gọi Store lấy chi tiết theo ID -->
-    <select id="getProjectById" statementType="CALLABLE" resultType="com.projectlearn.models.domain.Project">
+    <select id="getProjectById" statementType="CALLABLE" resultType="com.projectlearn.domain.Project">
         {call SPA_Project_GetById(
                 #{id, mode=IN, jdbcType=BIGINT}
               )}
