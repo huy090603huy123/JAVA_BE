@@ -1,6 +1,6 @@
 package com.projectlearn.utilities;
 
-import com.projectlearn.models.domain.User;
+import com.projectlearn.domain.User;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;

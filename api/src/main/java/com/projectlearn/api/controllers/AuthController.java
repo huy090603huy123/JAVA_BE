@@ -1,8 +1,8 @@
 package com.projectlearn.api.controllers;
 
-import com.projectlearn.models.request.LoginRequest;
-import com.projectlearn.models.request.RegisterRequest;
-import com.projectlearn.models.response.BaseResponse;
+import com.projectlearn.request.LoginRequest;
+import com.projectlearn.request.RegisterRequest;
+import com.projectlearn.response.BaseResponse;
 import com.projectlearn.services.interfaces.IAuthService;
 import jakarta.validation.Valid;
 import org.springframework.http.ResponseEntity;

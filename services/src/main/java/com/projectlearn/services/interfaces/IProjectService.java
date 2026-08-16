@@ -1,11 +1,11 @@
 package com.projectlearn.services.interfaces;
 
-import com.projectlearn.models.request.CreateProjectRequest;
-import com.projectlearn.models.request.GetProjectListRequest;
-import com.projectlearn.models.request.UpdateProjectRequest;
-import com.projectlearn.models.response.BaseResponse;
-import com.projectlearn.models.response.PagedResult;
-import com.projectlearn.models.response.ProjectResponse;
+import com.projectlearn.request.CreateProjectRequest;
+import com.projectlearn.request.GetProjectListRequest;
+import com.projectlearn.request.UpdateProjectRequest;
+import com.projectlearn.response.BaseResponse;
+import com.projectlearn.response.PagedResult;
+import com.projectlearn.response.ProjectResponse;
 
 public interface IProjectService {
     BaseResponse<Void> createProject(CreateProjectRequest request);

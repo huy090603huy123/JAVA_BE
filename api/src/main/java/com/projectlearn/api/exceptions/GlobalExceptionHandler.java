@@ -1,6 +1,6 @@
 package com.projectlearn.api.exceptions;
 
-import com.projectlearn.models.response.BaseResponse;
+import com.projectlearn.response.BaseResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;
