@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<!-- Namespace phải khớp chính xác với đường dẫn Interface -->
+<mapper namespace="com.projectlearn.repositories.interfaces.IUserRepository">
+
+    <!-- Gọi Store GetUserByUsername -->
+    <select id="getUserByUsername" statementType="CALLABLE" resultType="User">
+        {call SPA_User_GetUserByUsername(#{username, mode=IN, jdbcType=VARCHAR})}
+    </select>
+
+    <!-- Gọi Store CreateAccount -->
+    <insert id="createAccount" statementType="CALLABLE">
+        {call SPA_User_CreateAccount(
+                #{username, mode=IN, jdbcType=VARCHAR},
+                #{passwordHash, mode=IN, jdbcType=VARCHAR},
+                #{fullName, mode=IN, jdbcType=NVARCHAR}
+              )}
+    </insert>
+
+</mapper>

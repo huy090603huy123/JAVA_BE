@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.projectlearn.repositories.interfaces.IProjectRepository">
+
+    <!-- Gọi Store thêm mới dự án -->
+    <insert id="createProject" statementType="CALLABLE">
+        {call SPA_Project_Create(
+                #{projectName, mode=IN, jdbcType=NVARCHAR},
+                #{description, mode=IN, jdbcType=NVARCHAR}
+              )}
+    </insert>
+
+    <!-- Gọi Store lấy danh sách phân trang -->
+    <select id="getProjectList" statementType="CALLABLE" resultType="com.projectlearn.models.domain.Project">
+        {call SPA_Project_GetList(
+                #{keyword, mode=IN, jdbcType=NVARCHAR},
+                #{pageIndex, mode=IN, jdbcType=INTEGER},
+                #{pageSize, mode=IN, jdbcType=INTEGER},
+                #{sortBy, mode=IN, jdbcType=VARCHAR},
+                #{sortDesc, mode=IN, jdbcType=BIT}
+              )}
+    </select>
+
+    <!-- 1. Gọi Store lấy chi tiết theo ID -->
+    <select id="getProjectById" statementType="CALLABLE" resultType="com.projectlearn.models.domain.Project">
+        {call SPA_Project_GetById(
+                #{id, mode=IN, jdbcType=BIGINT}
+              )}
+    </select>
+
+    <!-- 2. Gọi Store cập nhật dự án -->
+    <update id="updateProject" statementType="CALLABLE">
+        {call SPA_Project_Update(
+                #{id, mode=IN, jdbcType=BIGINT},
+                #{projectName, mode=IN, jdbcType=NVARCHAR},
+                #{description, mode=IN, jdbcType=NVARCHAR}
+              )}
+    </update>
+
+    <!-- 3. Gọi Store xóa mềm dự án -->
+    <update id="deleteProject" statementType="CALLABLE">
+        {call SPA_Project_Delete(
+                #{id, mode=IN, jdbcType=BIGINT}
+              )}
+    </update>
+
+</mapper>

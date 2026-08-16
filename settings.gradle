@@ -1,0 +1,6 @@
+rootProject.name = 'Project-learn'
+include 'models'
+include 'utilities'
+include 'repositories'
+include 'services'
+include 'api'

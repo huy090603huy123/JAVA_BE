@@ -1,0 +1,24 @@
+plugins {
+    // Chỉ riêng tầng API mới được gắn plugin khởi chạy Spring Boot
+    id 'org.springframework.boot'
+}
+
+dependencies {
+    // API được gọi Service, Models, Utilities (Cấm gọi Repo)
+    implementation project(':services')
+    implementation project(':models')
+    implementation project(':utilities')
+
+    // Thư viện API Web
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+
+    implementation 'org.springframework.boot:spring-boot-starter-security'
+
+    implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:4.1.0'
+
+    implementation 'org.springframework.boot:spring-boot-starter-jdbc'
+    // Cung cấp Driver SQL Server lúc runtime
+    runtimeOnly 'com.microsoft.sqlserver:mssql-jdbc'
+
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+}

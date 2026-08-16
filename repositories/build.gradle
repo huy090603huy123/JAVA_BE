@@ -1,0 +1,9 @@
+dependencies {
+    // Repo được gọi Models và Utilities
+    implementation project(':models')
+    implementation project(':utilities')
+
+    // Thư viện gọi Database (Dapper của Java)
+    implementation 'org.mybatis.spring.boot:mybatis-spring-boot-starter:3.0.3'
+    runtimeOnly 'com.microsoft.sqlserver:mssql-jdbc'
+}

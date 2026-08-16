@@ -1,0 +1,39 @@
+plugins {
+    // Đã nâng cấp lên 4.1.0 theo đúng yêu cầu của bạn!
+    id 'org.springframework.boot' version '4.1.0' apply false
+    id 'io.spring.dependency-management' version '1.1.6' apply false
+}
+
+subprojects {
+    apply plugin: 'java'
+    apply plugin: 'io.spring.dependency-management'
+
+    group = 'com.projectlearn'
+    version = '0.0.1-SNAPSHOT'
+
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(25)
+        }
+    }
+
+    repositories {
+        mavenCentral()
+        // Kênh tải trực tiếp từ máy chủ Spring (Dành cho các phiên bản cực mới như 4.x)
+        maven { url 'https://repo.spring.io/milestone' }
+        maven { url 'https://repo.spring.io/snapshot' }
+    }
+
+    dependencyManagement {
+        imports {
+            // Đồng bộ BOM 4.1.0
+            mavenBom "org.springframework.boot:spring-boot-dependencies:4.1.0"
+        }
+    }
+
+    dependencies {
+        // Vẫn giữ Lombok bản vá lỗi JDK 25
+        compileOnly 'org.projectlombok:lombok:1.18.44'
+        annotationProcessor 'org.projectlombok:lombok:1.18.44'
+    }
+}
